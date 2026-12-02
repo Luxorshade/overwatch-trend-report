@@ -1,0 +1,119 @@
+{
+  "id": "2026-12-02",
+  "week": "Settimana 49 · 2 dic 2026",
+  "generatedAt": "2026-12-02T14:47:00+01:00",
+  "sources": ["web"],
+  "summary": "Settimana del reveal di Hudson: trailer animato il 3 dicembre alle 18:00 italiane, motion comic il 4 e gameplay durante le OWCS World Finals, prima della Stagione 6 \"Chasing Shadows\" dell'8 dicembre. Sui Reels dominano recap di fine anno e audio natalizi.",
+  "overwatch": [
+    {
+      "title": "Trailer animato di Hudson il 3 dicembre",
+      "date": "3 dicembre, 18:00 ora italiana (9:00 PT), su YouTube",
+      "detail": "Blizzard ha fissato una tabella di marcia per presentare il detective omnic, eroe numero 55 e nuovo eroe d'attacco. Il primo passo è il trailer animato: sarà la prima occasione per sentire la sua voce, anche se il doppiatore (originale e italiano) non è ancora stato annunciato.",
+      "idea": "Reel in giornata \"le prime parole di Hudson\": reaction alla sua voce nel trailer e sondaggio nei commenti su quale doppiatore italiano vorresti sentire.",
+      "url": "https://www.gosugamers.net/entertainment/news/79555-overwatch-confirms-hero-55-hudson-reveal-roadmap-launches-with-season-6-next-week"
+    },
+    {
+      "title": "Motion comic il 4 dicembre e gameplay alle World Finals",
+      "date": "Fumetto 4 dicembre; trailer di gameplay durante le OWCS World Finals (2-6 dicembre, data esatta non indicata)",
+      "detail": "Dopo il trailer arriva un fumetto animato sul passato del personaggio, poi un video di gameplay che mostrerà l'intero kit di abilità. Al momento abilità e ultimate non sono ancora pubbliche.",
+      "idea": "Dal motion comic estrai le battute di Hudson e degli altri personaggi che compaiono: \"chi conosce già Hudson?\" e quali interazioni potrebbero arrivare in gioco con quegli eroi.",
+      "url": "https://www.gosugamers.net/entertainment/news/79555-overwatch-confirms-hero-55-hudson-reveal-roadmap-launches-with-season-6-next-week"
+    },
+    {
+      "title": "Stagione 6 \"Chasing Shadows\" dall'8 dicembre",
+      "date": "8 dicembre (orario non indicato dalle fonti lette)",
+      "detail": "La nuova stagione porta Hudson in gioco e chiude l'arco narrativo di Talon del 2026. Nelle settimane precedenti era stata annunciata anche una mini-stagione di 6v6 a ruoli, ma le pagine lette questa settimana non aggiungono dettagli.",
+      "idea": "Serie \"prime interazioni di Hudson\" da girare il giorno del lancio: registra in partita le battute che scambia con gli altri eroi in italiano e pubblicale una per Reel.",
+      "url": "https://www.gosugamers.net/entertainment/news/79555-overwatch-confirms-hero-55-hudson-reveal-roadmap-launches-with-season-6-next-week"
+    },
+    {
+      "title": "Ultimi giorni per Cheer Rally, Taking Reign ed Excavation Initiative",
+      "date": "Fine il 7 dicembre; tifo extra guardando le dirette ufficiali dal 2 al 6 dicembre",
+      "detail": "Il Cheer Rally delle finali OWCS dà loot box, XP del pass battaglia e cosmetici, e si può accumulare tifo anche seguendo le trasmissioni ufficiali. Lo stesso giorno chiudono l'evento Taking Reign (con skin leggendaria di Doomfist e arma leggendaria di Vendetta) e l'Excavation Initiative.",
+      "idea": "Reel \"ultima chiamata\": le voiceline italiane di Doomfist e Vendetta montate su un conto alla rovescia verso il 7 dicembre.",
+      "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/"
+    }
+  ],
+  "audio": [
+    {
+      "title": "Coming Up Roses",
+      "artist": "Harry Styles",
+      "stage": "dicembre",
+      "use": "Recap dell'anno: si parte dicendo di non aver fatto granché quest'anno e poi si mostra una clip per ogni mese.",
+      "idea": "\"Il 2026 di Overwatch in voiceline\": una battuta italiana per ogni mese, dagli eroi nuovi agli eventi, chiudendo con la prima frase di Hudson."
+    },
+    {
+      "title": "Last Christmas (strumentale)",
+      "artist": "Wham!",
+      "stage": "stagionale",
+      "use": "Formato \"Caro Babbo Natale, porto la taglia...\" completato con un desiderio che non ha taglia.",
+      "idea": "\"Caro Babbo Natale, porto la taglia... Hudson in italiano\": e poi parte la sua prima voiceline doppiata (o il tuo desiderio sul doppiatore)."
+    },
+    {
+      "title": "Housewife",
+      "artist": "Tate McRae",
+      "stage": "dicembre",
+      "use": "B-roll sulla frase \"voglio fare un sacco di soldi\" e poi come li spenderesti; usato anche per lip-sync e coreografie in coppia.",
+      "idea": "\"Voglio fare un sacco di monete leggendarie e...\" e poi le skin che compreresti, ognuna presentata dalla voiceline italiana dell'eroe."
+    },
+    {
+      "title": "Drop It Like It's Hot x Stayin' Alive (ALTÉGO Mix)",
+      "artist": "altego_music",
+      "stage": "al picco",
+      "use": "Un solo messaggio a schermo che si ingrandisce a tempo.",
+      "idea": "Testo che zooma \"Hudson parla italiano dal 3 dicembre\" e sotto la tua reaction alla prima battuta."
+    },
+    {
+      "title": "Who You Share it With",
+      "artist": "Layup",
+      "stage": "al picco",
+      "use": "Post di gratitudine di fine anno, del tipo \"cosa ho imparato quest'anno\".",
+      "idea": "\"Cosa mi hanno insegnato gli eroi di Overwatch nel 2026\": una lezione per ogni voiceline italiana, con la frase a schermo."
+    },
+    {
+      "title": "Deck The Halls (Jazz)",
+      "artist": "Global Genius",
+      "stage": "al picco",
+      "use": "\"Come ho fatto il mio albero\", mostrando un passaggio alla volta.",
+      "idea": "\"Come si costruisce un Reel di voiceline\": scelta della battuta, taglio, sottotitoli, montaggio, passaggio per passaggio."
+    },
+    {
+      "title": "Yellow",
+      "artist": "Coldplay",
+      "stage": "in crescita",
+      "use": "Il \"ciao dicembre\": momenti caldi e luminosi con un augurio per il mese.",
+      "idea": "\"Ciao dicembre\" con le voiceline più dolci e positive degli eroi in italiano (Mercy, Lúcio, Baptiste...)."
+    },
+    {
+      "title": "Vogue (Single Version)",
+      "artist": "Madonna",
+      "stage": "in crescita",
+      "use": "Cambi di outfit e pose a ritmo.",
+      "idea": "Sfilata di skin dello stesso eroe a ogni battuta, con la sua voiceline italiana più vanitosa (ad esempio Sojourn, Widowmaker o Junker Queen)."
+    },
+    {
+      "title": "Training Season",
+      "artist": "Dua Lipa",
+      "stage": "dicembre",
+      "use": "Si apre con \"non devi limitarti a una sola nicchia\" e poi una carrellata veloce dei propri interessi.",
+      "idea": "\"Non devi avere un solo main\": carrellata di eroi diversi, ognuno con mezzo secondo della sua voiceline italiana."
+    }
+  ],
+  "hashtags": [
+    { "tag": "#overwatch", "why": "Tag principale del gioco: classifica subito il video." },
+    { "tag": "#overwatchita", "why": "Community italiana, pubblico più vicino al tuo." },
+    { "tag": "#doppiaggioitaliano", "why": "Intercetta chi segue i doppiatori, anche fuori dal gaming." },
+    { "tag": "#voiceline", "why": "Descrive il formato dei tuoi video." },
+    { "tag": "#hudson", "why": "Tag della settimana: trailer, fumetto e gameplay del nuovo eroe escono tra il 3 e il 6 dicembre." }
+  ],
+  "notes": "Fonti solo web: la lettura della Dashboard professionale di Instagram è disattivata in config.json. Gli audio vengono da liste internazionali (SocialPilot del 2 dicembre, New Engen dell'1 dicembre, Kabo dell'1-2 dicembre, Later del 27 novembre): non ho trovato una classifica italiana aggiornata (Very Content è ferma a settembre). Lo stadio \"al picco\" o \"in crescita\" è quello indicato da SocialPilot; dove la fonte non lo dice ho messo il mese. Molti brani di etichette sono limitati per gli account business: controlla nell'app che l'audio sia disponibile e abbia la freccia di tendenza. Doppiatore di Hudson (originale e italiano), abilità e orario d'inizio della Stagione 6 non sono ancora noti; non ho trovato notizie nuove sul doppiaggio italiano né nuove voiceline o interazioni questa settimana. Le date dell'evento invernale (Winter Wonderland) 2026 non risultano ancora annunciate nelle fonti lette. Il titolo \"Chasing Shadows\" della Stagione 6 viene da GosuGamers. Gli hashtag sono una selezione ragionata per la nicchia, non una classifica misurata. Limite Instagram: massimo 5 hashtag per post o Reel.",
+  "links": [
+    { "title": "GosuGamers: roadmap del reveal di Hudson e Stagione 6", "url": "https://www.gosugamers.net/entertainment/news/79555-overwatch-confirms-hero-55-hudson-reveal-roadmap-launches-with-season-6-next-week" },
+    { "title": "Blizzard: note delle patch e calendario eventi", "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/" },
+    { "title": "Dexerto: data della Stagione 6, Hudson e 6v6 a ruoli", "url": "https://www.dexerto.com/wikis/overwatch/overwatch-season-6-update/" },
+    { "title": "SocialPilot: audio di tendenza della settimana", "url": "https://www.socialpilot.co/blog/instagram-reels-trends" },
+    { "title": "New Engen: tendenze Instagram di dicembre 2026", "url": "https://newengen.com/insights/instagram-trends/" },
+    { "title": "Kabo: audio Reels in tendenza oggi", "url": "https://kabo.sh/tools/trending-instagram-audio" },
+    { "title": "Later: tendenze Reels della settimana", "url": "https://later.com/blog/instagram-reels-trends/" }
+  ]
+}

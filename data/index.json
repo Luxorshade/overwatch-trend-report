@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-11-28T15:00:00+01:00",
+  "updatedAt": "2026-12-02T14:47:00+01:00",
   "reports": [
+    {
+      "id": "2026-12-02",
+      "week": "Settimana 49 · 2 dic 2026",
+      "summary": "Settimana del reveal di Hudson: trailer animato il 3 dicembre alle 18:00 italiane, motion comic il 4 e gameplay durante le OWCS World Finals, prima della Stagione 6 \"Chasing Shadows\" dell'8 dicembre. Sui Reels dominano recap di fine anno e audio natalizi.",
+      "file": "reports/2026-12-02.json"
+    },
     {
       "id": "2026-11-28",
       "week": "Settimana 48 · 28 nov 2026",
