@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-02T14:47:00+01:00",
+  "updatedAt": "2026-12-09T14:47:00+01:00",
   "reports": [
+    {
+      "id": "2026-12-09",
+      "week": "Settimana 50 · 9 dic 2026",
+      "summary": "La Stagione 6 \"Chasing Shadows\" è partita l'8 dicembre: Hudson è giocabile (voce originale di Liam O'Brien) e l'evento Winter Wanderland, fino al 4 gennaio, sblocca i suoi \"Block Reports\" audio. Sui Reels restano forti recap di fine anno e audio natalizi.",
+      "file": "reports/2026-12-09.json"
+    },
     {
       "id": "2026-12-02",
       "week": "Settimana 49 · 2 dic 2026",
