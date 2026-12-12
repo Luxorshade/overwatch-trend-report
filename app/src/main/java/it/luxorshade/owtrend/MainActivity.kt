@@ -89,6 +89,7 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         ReportCheckWorker.ensureChannel(this)
         ReportCheckWorker.schedule(this)
+        ReportCheckWorker.subscribeToPush()
         if (Build.VERSION.SDK_INT >= 33) {
             askNotifications.launch(Manifest.permission.POST_NOTIFICATIONS)
         }

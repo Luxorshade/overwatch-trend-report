@@ -1,0 +1,31 @@
+name: Notifica nuovo report
+
+# Parte quando l'agent fa push di data/index.json su main.
+# Si può anche lanciare a mano (Actions → Notifica nuovo report → Run workflow) per provare.
+on:
+  push:
+    branches: [main]
+    paths: [data/index.json]
+  workflow_dispatch:
+
+jobs:
+  push:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installa le librerie Google
+        run: pip install google-auth requests
+
+      - name: Manda la notifica push
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          BEFORE_SHA: ${{ github.event.before }}
+          EVENT_NAME: ${{ github.event_name }}
+        run: python3 .github/scripts/notifica_fcm.py

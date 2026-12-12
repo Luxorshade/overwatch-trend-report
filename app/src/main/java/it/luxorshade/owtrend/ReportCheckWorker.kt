@@ -29,6 +29,8 @@ class ReportCheckWorker(context: Context, params: WorkerParameters) :
 
     override suspend fun doWork(): Result {
         val repo = Repository(applicationContext)
+        // Rinnova l'iscrizione alle push (utile se la prima volta non c'era rete)
+        subscribeToPush()
         if (!repo.notificationsEnabled) return Result.success()
         return try {
             val latest = repo.latestSummary() ?: return Result.success()
@@ -43,34 +45,52 @@ class ReportCheckWorker(context: Context, params: WorkerParameters) :
         }
     }
 
-    private fun notify(summary: ReportSummary) {
-        val ctx = applicationContext
-        if (Build.VERSION.SDK_INT >= 33 &&
-            ContextCompat.checkSelfPermission(ctx, Manifest.permission.POST_NOTIFICATIONS)
-            != PackageManager.PERMISSION_GRANTED
-        ) return
-
-        ensureChannel(ctx)
-        val intent = Intent(ctx, MainActivity::class.java).apply {
-            flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP
-        }
-        val pending = PendingIntent.getActivity(
-            ctx, 0, intent, PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT
-        )
-        val notification = NotificationCompat.Builder(ctx, CHANNEL_ID)
-            .setSmallIcon(android.R.drawable.stat_notify_more)
-            .setContentTitle("Nuovo report: ${summary.week}")
-            .setContentText(summary.summary)
-            .setStyle(NotificationCompat.BigTextStyle().bigText(summary.summary))
-            .setContentIntent(pending)
-            .setAutoCancel(true)
-            .build()
-        NotificationManagerCompat.from(ctx).notify(1001, notification)
-    }
+    private fun notify(summary: ReportSummary) =
+        showReportNotification(applicationContext, summary.week, summary.summary)
 
     companion object {
         private const val CHANNEL_ID = "report_settimanale"
         private const val WORK_NAME = "controllo_report"
+
+        /** Argomento Firebase a cui la GitHub Action manda la push del nuovo report. */
+        const val PUSH_TOPIC = "report-settimanale"
+
+        /**
+         * Iscrive il telefono alle notifiche push. Se l'app è stata compilata senza
+         * google-services.json, Firebase non è configurato: si usa solo il controllo periodico.
+         */
+        fun subscribeToPush() {
+            try {
+                com.google.firebase.messaging.FirebaseMessaging.getInstance()
+                    .subscribeToTopic(PUSH_TOPIC)
+            } catch (e: Exception) {
+                // Firebase non configurato: nessuna push, resta il controllo ogni 4 ore
+            }
+        }
+
+        fun showReportNotification(ctx: Context, week: String, summary: String) {
+            if (Build.VERSION.SDK_INT >= 33 &&
+                ContextCompat.checkSelfPermission(ctx, Manifest.permission.POST_NOTIFICATIONS)
+                != PackageManager.PERMISSION_GRANTED
+            ) return
+
+            ensureChannel(ctx)
+            val intent = Intent(ctx, MainActivity::class.java).apply {
+                flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP
+            }
+            val pending = PendingIntent.getActivity(
+                ctx, 0, intent, PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT
+            )
+            val notification = NotificationCompat.Builder(ctx, CHANNEL_ID)
+                .setSmallIcon(android.R.drawable.stat_notify_more)
+                .setContentTitle("Nuovo report: $week")
+                .setContentText(summary)
+                .setStyle(NotificationCompat.BigTextStyle().bigText(summary))
+                .setContentIntent(pending)
+                .setAutoCancel(true)
+                .build()
+            NotificationManagerCompat.from(ctx).notify(1001, notification)
+        }
 
         fun ensureChannel(ctx: Context) {
             val channel = NotificationChannel(
