@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-09T14:47:00+01:00",
+  "updatedAt": "2026-12-13T00:45:00+01:00",
   "reports": [
+    {
+      "id": "2026-12-13",
+      "week": "Settimana 50 · 13 dic 2026",
+      "summary": "Prima settimana di Hudson in gioco: l'11 dicembre Blizzard ha corretto tre bug della sua carica Roughhouse, mentre la mini-stagione 6v6 a ruoli (fino al 4 gennaio) riporta in auge le coppie di tank. Sui Reels dominano Mariah Carey, i recap di fine anno e il trend \"che lingue parli?\", perfetto per il doppiaggio.",
+      "file": "reports/2026-12-13.json"
+    },
     {
       "id": "2026-12-09",
       "week": "Settimana 50 · 9 dic 2026",
