@@ -1,0 +1,115 @@
+{
+  "id": "2026-12-16",
+  "week": "Settimana 51 · 16 dic 2026",
+  "generatedAt": "2026-12-16T14:50:00+01:00",
+  "sources": ["web"],
+  "summary": "Settimana tranquilla sul fronte patch (l'ultimo aggiornamento resta quello dell'11 dicembre su Hudson): l'attesa è tutta per il crossover con Fallout, annunciato ma ancora senza data, e per Happy Holidays dal 22 dicembre. Sui Reels dominano i classici natalizi e gli strumentali \"cozy\" come Hot Cocoa Swing.",
+  "overwatch": [
+    {
+      "title": "Crossover con Fallout: confermato, ma senza data né eroi",
+      "date": "Annunciato con il trailer della Stagione 6 (7-8 dicembre); nessuna novità fino al 16 dicembre",
+      "detail": "Il trailer di A caccia di Ombre si chiude con lo schermo \"Please stand by\" di Vault Boy e un'armatura atomica T-60. Blizzard non ha ancora detto quando arriva né quali eroi coinvolge: le ipotesi dei siti (Reinhardt in armatura atomica, Hudson ispirato a Nick Valentine, Cassidy ghoul) sono solo speculazioni.",
+      "idea": "\"Gli eroi di Overwatch pronti per la Zona Contaminata\": metti in fila le voiceline italiane più post-apocalittiche (Junkrat e Roadhog dall'Outback devastato, Reinhardt sulla sua armatura) con il filtro verde del Pip-Boy e chiedi nei commenti chi vorrebbero vedere con una skin Fallout.",
+      "url": "https://www.keengamer.com/articles/news/overwatch-officially-announces-fallout-crossover/"
+    },
+    {
+      "title": "Happy Holidays e Caveau di Maximilien in arrivo",
+      "date": "Happy Holidays dal 22 dicembre (una fonte dice 23); Caveau di Maximilien 22-28 dicembre",
+      "detail": "Con Happy Holidays le sfide giornaliere danno casse premio (1 leggendaria, 3 epiche e 8 normali). Dal 22 al 28 dicembre torna il Caveau di Maximilien, mentre Winter Wanderland con i Block Reports audio di Hudson e Mischief & Magic Wonderland restano attivi fino al 4 gennaio.",
+      "idea": "\"Il calendario dell'Avvento delle voiceline\": dal 17 al 24 dicembre una voiceline italiana natalizia o invernale al giorno, chiudendo la serie con un Block Report di Hudson.",
+      "url": "https://www.gosugamers.net/entertainment/news/79576-overwatch-season-6-confirms-fallout-collab-mythic-skins-map-rework-and-more"
+    },
+    {
+      "title": "Saldi per i 30 anni di Battle.net e skin mitiche di Ashe e Zarya",
+      "date": "Saldi Battle.net dal 17 dicembre al 5 gennaio; skin mitiche disponibili dalla Stagione 6",
+      "detail": "La Stagione 6 ha portato la skin mitica Ashe \"Shadow Chrysalis\" e la skin mitica d'arma di Zarya \"Nova Reactor\", oltre al rework di Blizzard World. Dal 17 dicembre partono i saldi per il trentesimo anniversario di Battle.net e prosegue fino all'11 gennaio la vendita Holiday Vault.",
+      "idea": "\"Ashe e B.O.B. in italiano\": un Reel con le interazioni di Ashe (con B.O.B. e con Cassidy) montate sopra la nuova skin mitica.",
+      "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/"
+    },
+    {
+      "title": "Ultimo aggiornamento: l'hotfix dell'11 dicembre su Hudson",
+      "date": "11 dicembre (nessuna patch tra il 12 e il 16 dicembre)",
+      "detail": "Non ci sono note delle patch nuove questa settimana: l'ultima resta la correzione della carica Roughhouse di Hudson (danni eccessivi a Domina e Sigma, interruzione vicino ai muri, rallentamento su Orisa in Fortificazione). La mini-stagione 6v6 a ruoli continua fino al 4 gennaio.",
+      "idea": "\"Hudson indaga sugli eroi\": un finto interrogatorio noir in cui ogni sospettato risponde con una propria voiceline italiana, ora che Hudson si gioca senza i bug della prima settimana.",
+      "url": "https://patchbot.io/games/overwatch"
+    }
+  ],
+  "audio": [
+    {
+      "title": "Hot Cocoa Swing",
+      "artist": "Peaceful Reveries",
+      "stage": "in crescita",
+      "use": "Strumentale jazz accogliente per ricette, stanze addobbate e reveal tranquilli.",
+      "idea": "\"Serata cioccolata calda con gli eroi\": inquadratura cozy del setup o del menu di gioco e, sopra, le voiceline italiane più calme e gentili (Mei, Zenyatta, Baptiste)."
+    },
+    {
+      "title": "December Magic",
+      "artist": "Peaceful Reveries",
+      "stage": "in crescita",
+      "use": "Passeggiate sulla neve e reveal di prodotti o collezioni invernali.",
+      "idea": "Sfilata delle skin invernali della Stagione 6 (compresa la Bastion leggendaria di Winter Wanderland), ognuna accompagnata da una battuta italiana dell'eroe."
+    },
+    {
+      "title": "Rockin' Around the Christmas Tree",
+      "artist": "Brenda Lee",
+      "stage": "al picco",
+      "use": "Allestimento dell'albero, outfit per le feste e allenamenti a tema.",
+      "idea": "\"Addobbiamo l'albero di Overwatch\": ogni pallina è un eroe e, quando la appendi, parte una sua voiceline italiana."
+    },
+    {
+      "title": "Underneath the Tree",
+      "artist": "Kelly Clarkson",
+      "stage": "in crescita",
+      "use": "Trend \"smettete di chiedere a Babbo Natale\": vanto ironico mostrando una clip del proprio lavoro.",
+      "idea": "\"Smettete di chiedere regali a Babbo Natale, io faccio questo di lavoro\": clip del montaggio delle tue voiceline in italiano con il doppiatore di turno in sottofondo."
+    },
+    {
+      "title": "Summer Love",
+      "artist": "Justin Timberlake",
+      "stage": "in crescita",
+      "use": "Intro \"Qualcuno mi chiama…\": dal soprannome alla propria specialità.",
+      "idea": "\"Qualcuno mi chiama quello delle voiceline…\": presentazione del profilo con una carrellata dei doppiatori italiani che hai raccontato quest'anno."
+    },
+    {
+      "title": "Driving Home for Christmas",
+      "artist": "Chris Rea",
+      "stage": "in crescita",
+      "use": "Valigie, viaggi verso casa e guide ai regali dell'ultimo minuto.",
+      "idea": "\"Gli eroi tornano a casa per Natale\": una mappa del mondo e, per ogni tappa, la voiceline italiana di un eroe sul proprio paese (Torbjörn, Reinhardt, Mei, Lúcio)."
+    },
+    {
+      "title": "Run Rudolph Run",
+      "artist": "Chuck Berry",
+      "stage": "in crescita",
+      "use": "Contenuti natalizi veloci con tagli rapidi.",
+      "idea": "Raffica di voiceline italiane sulla velocità (Tracer, Lúcio, Genji) montate a tempo, come una corsa verso il Natale."
+    },
+    {
+      "title": "Audio originale \"Where Did All Your Money Go\"",
+      "artist": "@ricothebullyrescue",
+      "stage": "in crescita",
+      "use": "Bip del pagamento con carta seguiti dalla vetrina di ciò che si è comprato.",
+      "idea": "\"Dove sono finiti i miei Coin?\": a ogni bip una skin comprata (mitica di Ashe, Street Fighter, Emre schiaccianoci) con la sua battuta italiana, giusto in tempo per i saldi Battle.net."
+    }
+  ],
+  "hashtags": [
+    { "tag": "#overwatch", "why": "Tag principale del gioco: classifica subito il video." },
+    { "tag": "#overwatchita", "why": "Community italiana, pubblico più vicino al tuo." },
+    { "tag": "#doppiaggioitaliano", "why": "Intercetta chi segue i doppiatori, anche fuori dal gaming." },
+    { "tag": "#voiceline", "why": "Descrive il formato dei tuoi video." },
+    { "tag": "#fallout", "why": "Tag della settimana: il crossover annunciato è l'argomento più atteso e porta anche i fan di Fallout." }
+  ],
+  "notes": "Fonti solo web: la lettura della Dashboard professionale di Instagram è disattivata in config.json. Non ho trovato fonti italiane aggiornate sugli audio dei Reels (la pagina di Crescitaly non nomina brani recenti), quindi gli audio vengono da liste internazionali: CreatorDB e Virlo aggiornati al 16 dicembre, SocialPilot al 14 dicembre, Later e New Engen all'11 dicembre. Lo stadio viene da CreatorDB (\"Peaking\"/\"Rising\") e SocialPilot; \"Where Did All Your Money Go\" ha l'etichetta \"in crescita\" solo su CreatorDB. Molti brani di etichette sono limitati per gli account business: controlla nell'app che l'audio sia disponibile. Tra il 12 e il 16 dicembre non ho trovato nuove note delle patch né annunci ufficiali: le novità sono soprattutto eventi in calendario. Le fonti non concordano sull'inizio di Happy Holidays (22 dicembre per GosuGamers e OnPoint, 23 per gamer.org). Per Fallout non ci sono data, eroi né skin ufficiali. Non ho trovato notizie sul doppiatore italiano di Hudson né elenchi di nuove interazioni in italiano: vanno verificati in gioco. Gli hashtag sono una selezione ragionata per la nicchia, non una classifica misurata. Limite Instagram: massimo 5 hashtag per post o Reel.",
+  "links": [
+    { "title": "Blizzard: note delle patch (hotfix 11 dicembre e Stagione 6)", "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/" },
+    { "title": "Blizzard (italiano): Stagione 6 A caccia di Ombre", "url": "https://overwatch.blizzard.com/it-it/news/24316571" },
+    { "title": "Patchbot: cronologia degli aggiornamenti di Overwatch", "url": "https://patchbot.io/games/overwatch" },
+    { "title": "GosuGamers: Fallout, skin mitiche ed eventi della Stagione 6", "url": "https://www.gosugamers.net/entertainment/news/79576-overwatch-season-6-confirms-fallout-collab-mythic-skins-map-rework-and-more" },
+    { "title": "KeenGamer: annuncio del crossover con Fallout", "url": "https://www.keengamer.com/articles/news/overwatch-officially-announces-fallout-crossover/" },
+    { "title": "OnPoint4Gamers: Stagione 6 e teaser di Fallout", "url": "https://onpoint4gamers.com/overwatch-season-6-hudson-fallout-collab/" },
+    { "title": "CreatorDB: audio Instagram della settimana (16 dicembre)", "url": "https://creatordb.app/free-tools/trending-instagram-audio/" },
+    { "title": "Virlo: canzoni di tendenza su Instagram (16 dicembre)", "url": "https://virlo.ai/data/trending-songs-on-instagram" },
+    { "title": "SocialPilot: tendenze Reels di dicembre", "url": "https://www.socialpilot.co/blog/instagram-reels-trends" },
+    { "title": "New Engen: tendenze Instagram di dicembre", "url": "https://newengen.com/insights/instagram-trends/" }
+  ]
+}

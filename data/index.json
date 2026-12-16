@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-13T00:45:00+01:00",
+  "updatedAt": "2026-12-16T14:50:00+01:00",
   "reports": [
+    {
+      "id": "2026-12-16",
+      "week": "Settimana 51 · 16 dic 2026",
+      "summary": "Settimana tranquilla sul fronte patch (l'ultimo aggiornamento resta quello dell'11 dicembre su Hudson): l'attesa è tutta per il crossover con Fallout, annunciato ma ancora senza data, e per Happy Holidays dal 22 dicembre. Sui Reels dominano i classici natalizi e gli strumentali \"cozy\" come Hot Cocoa Swing.",
+      "file": "reports/2026-12-16.json"
+    },
     {
       "id": "2026-12-13",
       "week": "Settimana 50 · 13 dic 2026",
