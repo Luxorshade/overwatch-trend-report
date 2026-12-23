@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-16T14:50:00+01:00",
+  "updatedAt": "2026-12-23T14:55:00+01:00",
   "reports": [
+    {
+      "id": "2026-12-23",
+      "week": "Settimana 52 · 23 dic 2026",
+      "summary": "Settimana densa di patch: il 17 dicembre Happy Holidays (22 dicembre - 4 gennaio) e correzioni per Hudson, il 18 un bilanciamento con sezione dedicata al 6v6 (Junker Queen, D.Va, Widowmaker, Sombra e altri). Il crossover con Fallout resta senza data. Sui Reels dominano i classici natalizi e il format \"December Really Said...\".",
+      "file": "reports/2026-12-23.json"
+    },
     {
       "id": "2026-12-16",
       "week": "Settimana 51 · 16 dic 2026",

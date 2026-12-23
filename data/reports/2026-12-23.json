@@ -1,0 +1,125 @@
+{
+  "id": "2026-12-23",
+  "week": "Settimana 52 · 23 dic 2026",
+  "generatedAt": "2026-12-23T14:55:00+01:00",
+  "sources": ["web"],
+  "summary": "Settimana densa di patch: il 17 dicembre Happy Holidays (22 dicembre - 4 gennaio) e correzioni per Hudson, il 18 un bilanciamento con sezione dedicata al 6v6 (Junker Queen, D.Va, Widowmaker, Sombra e altri). Il crossover con Fallout resta senza data. Sui Reels dominano i classici natalizi e il format \"December Really Said...\".",
+  "overwatch": [
+    {
+      "title": "Patch del 18 dicembre: bilanciamento con sezione separata per il 6v6",
+      "date": "18 dicembre 2026",
+      "detail": "Per la prima volta le note dividono 5v5 e 6v6. Junker Queen torna a 9 secondi di recupero su Carneficina e perde un po' di danno per pallino nel 6v6; nel 6v6 calano anche la vita del mech di D.Va, di Doomfist e di Widowmaker. In tutte le modalità: Raggio orbitale di Juno potenzia meno i danni, Hotfix di Sombra dura meno e la barriera di Reinhardt si rigenera più lentamente. Toccati anche Mauga, Hazard, Ana, Brigitte, Kiriko, Moira, Mizuki e Reaper.",
+      "idea": "\"Gli eroi reagiscono al nerf\": per ogni eroe toccato dalla patch una sua voiceline italiana che sembra commentare la modifica (Junker Queen che si lamenta, Widowmaker sprezzante, Reinhardt orgoglioso della sua barriera), con il numero della modifica in sovrimpressione.",
+      "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/12/"
+    },
+    {
+      "title": "Happy Holidays è partito: casse premio fino al 4 gennaio",
+      "date": "Dal 22 dicembre 2026 al 4 gennaio 2027 (date confermate dalle note del 17 dicembre)",
+      "detail": "Completando le sfide giornaliere si ricevono regali: in totale 1 cassa leggendaria, 3 epiche e 8 normali. Restano attivi fino al 4 gennaio anche Winter Wanderland (con i Block Reports audio di Hudson) e Mischief & Magic Wonderland.",
+      "idea": "\"Apro i regali degli eroi\": ogni cassa aperta è introdotta dalla voiceline italiana di auguri o di vittoria di un eroe diverso; chiudi con la leggendaria e la battuta più esagerata (Junkrat o Reinhardt).",
+      "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/12/"
+    },
+    {
+      "title": "Patch del 17 dicembre: bug di Hudson corretti e test tecnico DirectX 11",
+      "date": "17 dicembre 2026",
+      "detail": "Correzioni per Hudson (danni mitigati, lancio della High Line, interazione tra Weatherproof e Downpour), per Sojourn e Doctrine e per le personalizzazioni di Drive; i codici replay sono stati azzerati. Lo stesso giorno è uscito un client di prova facoltativo su Battle.net con miglioramenti DirectX 11, che durerà fino alla patch di metà Stagione 6 (data non comunicata). Blizzard ha anche anticipato un'ulteriore patch di bilanciamento 6v6 \"presto\".",
+      "idea": "\"Il detective Hudson chiude il caso dei bug\": montaggio noir in bianco e nero con le battute di Hudson sopra le clip dei bug della prima settimana, poi lo stesso momento dopo la patch. Usa la voce originale (Liam O'Brien) finché non si conferma il doppiatore italiano.",
+      "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/12/"
+    },
+    {
+      "title": "Crossover con Fallout: ancora nessuna data",
+      "date": "Teaser del 7 dicembre; nessun annuncio fino al 23 dicembre",
+      "detail": "Dopo il cartello \"Please stand by\" con Vault Boy e il riflesso di un'armatura atomica nel trailer della Stagione 6, Blizzard non ha comunicato né data né eroi né skin. Le skin ipotizzate dai siti restano supposizioni dei fan.",
+      "idea": "\"Gli S.P.E.C.I.A.L. degli eroi\": assegna a ogni eroe la statistica di Fallout che lo rappresenta (Forza a Reinhardt, Carisma a Lúcio, Fortuna a Junkrat) e fai \"confermare\" la scelta con una sua voiceline italiana.",
+      "url": "https://games.gg/overwatch/guides/overwatch-fallout-collab-release-date/"
+    }
+  ],
+  "audio": [
+    {
+      "title": "Rockin' Around the Christmas Tree",
+      "artist": "Brenda Lee",
+      "stage": "al picco",
+      "use": "Primo albero di Natale, outfit per le feste e allenamenti a tema (circa 2 milioni di Reels).",
+      "idea": "\"Addobbiamo l'albero di Overwatch\": ogni pallina è un eroe e, quando la appendi, parte la sua voiceline italiana."
+    },
+    {
+      "title": "Holly Jolly Christmas",
+      "artist": "Michael Bublé",
+      "stage": "al picco",
+      "use": "Addobbi dell'ultimo minuto e clip nostalgiche.",
+      "idea": "\"Gli eroi all'ultimo minuto\": chi arriva in ritardo alla festa (Tracer che \"torna indietro\", Reaper che si teletrasporta) con le loro battute italiane a tempo."
+    },
+    {
+      "title": "It's the Most Wonderful Time of the Year",
+      "artist": "Andy Williams",
+      "stage": "al picco",
+      "use": "Ricette natalizie e unghie a tema.",
+      "idea": "Carrellata delle skin invernali della Stagione 6 e di Winter Wanderland, ognuna con la frase italiana più \"festosa\" dell'eroe."
+    },
+    {
+      "title": "Christmas (Baby Please Come Home)",
+      "artist": "Darlene Love",
+      "stage": "al picco",
+      "use": "Idee per foto natalizie.",
+      "idea": "\"Torna a casa per Natale\": le interazioni italiane tra eroi legati da un rapporto familiare (Genji e Hanzo, Torbjörn e Brigitte) come cartoline di famiglia."
+    },
+    {
+      "title": "December Magic",
+      "artist": "Peaceful Reveries",
+      "stage": "in crescita",
+      "use": "Passeggiate sulla neve, lanci di prodotti natalizi e animali con addobbi.",
+      "idea": "Mei nella neve con le sue voiceline italiane più dolci, alternate a Snowball: un Reel calmo da mettere nella settimana di Natale."
+    },
+    {
+      "title": "Hot Cocoa Swing",
+      "artist": "Peaceful Reveries",
+      "stage": "in crescita",
+      "use": "Dolcetti facili e reveal accoglienti della casa.",
+      "idea": "\"Serata cioccolata calda con gli eroi\": setup cozy e, sopra, le battute italiane più tranquille (Zenyatta, Baptiste, Mei)."
+    },
+    {
+      "title": "Snowman (Slowed Down)",
+      "artist": "Sia",
+      "stage": "in crescita",
+      "use": "Guide di città a Natale e clip della prima neve.",
+      "idea": "\"Le mappe di Overwatch a Natale\": tour delle mappe invernali con la voiceline italiana dell'eroe di casa per ogni tappa."
+    },
+    {
+      "title": "Human Nature",
+      "artist": "Michael Jackson",
+      "stage": "in crescita",
+      "use": "Passeggiate notturne e skyline, soprattutto New York.",
+      "idea": "Atmosfera noir per Hudson: la sua mappa notturna e le sue battute da detective, perfette per il mood \"città di notte\"."
+    },
+    {
+      "title": "Audio originale \"December Really Said...\"",
+      "artist": "justtrip.it",
+      "stage": "al picco",
+      "use": "Format caotico sul mese più pieno dell'anno: una lista rapida di tutto quello che succede a dicembre.",
+      "idea": "\"Dicembre su Overwatch ha detto...\": nuova stagione, Hudson, due patch, Happy Holidays, teaser di Fallout, ognuno con una voiceline italiana di reazione."
+    },
+    {
+      "title": "Audio originale \"ChatGPT Wrapped\"",
+      "artist": "arti.djs",
+      "stage": "in crescita",
+      "use": "Riepilogo dell'anno costruito a partire dalle proprie chat.",
+      "idea": "\"Il mio 2026 da voice-nerd\": recap dei video sulle voiceline e sui doppiatori italiani che hai pubblicato quest'anno, con il più visto in chiusura."
+    }
+  ],
+  "hashtags": [
+    { "tag": "#overwatch", "why": "Tag principale del gioco: classifica subito il video." },
+    { "tag": "#overwatchita", "why": "Community italiana, il pubblico più vicino al tuo." },
+    { "tag": "#doppiaggioitaliano", "why": "Intercetta chi segue i doppiatori, anche fuori dal gaming." },
+    { "tag": "#voiceline", "why": "Descrive il formato dei tuoi video." },
+    { "tag": "#natale", "why": "Tag della settimana: Happy Holidays e gli audio natalizi sono al centro dei contenuti fino al 25." }
+  ],
+  "notes": "Fonti solo web: la lettura della Dashboard professionale di Instagram è disattivata in config.json. Non ho trovato fonti italiane aggiornate che nominino brani di tendenza (la pagina di Crescitaly è di giugno e non cita titoli), quindi gli audio vengono da liste internazionali: soprattutto SocialPilot (edizione della settimana prima di Natale, senza data precisa), con stadio e numero di Reels indicati dalla fonte. Metricool è fermo al 2 dicembre e non è stato usato. CreatorDB e Virlo, usati la settimana scorsa, non erano leggibili in questa esecuzione. Molti brani di etichette sono limitati per gli account business: controlla nell'app che l'audio sia disponibile. Le note delle patch del 17 e 18 dicembre vengono dalla pagina ufficiale; non c'è ancora una data per la patch di metà stagione né per l'ulteriore bilanciamento 6v6. Il Caveau di Maximilien (22-28 dicembre) è citato solo da siti non ufficiali. Per Fallout non ci sono data, eroi né skin ufficiali. Non ho trovato notizie sul doppiatore italiano di Hudson (le fonti citano solo la voce originale di Liam O'Brien) né su nuove interazioni in italiano: vanno verificate in gioco. Gli hashtag sono una selezione ragionata per la nicchia, non una classifica misurata. Limite Instagram: massimo 5 hashtag per post o Reel.",
+  "links": [
+    { "title": "Blizzard: note delle patch di dicembre (17 e 18 dicembre)", "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/12/" },
+    { "title": "Blizzard: blog di Overwatch", "url": "https://overwatch.blizzard.com/blog/" },
+    { "title": "games.gg: data del crossover con Fallout (stato al 21 dicembre)", "url": "https://games.gg/overwatch/guides/overwatch-fallout-collab-release-date/" },
+    { "title": "esports.gg: Liam O'Brien è la voce originale di Hudson", "url": "https://esports.gg/news/overwatch/overwatch-hudson-voice-actor-revealed-its-liam-obrien/" },
+    { "title": "SocialPilot: tendenze Reels della settimana di Natale", "url": "https://www.socialpilot.co/blog/instagram-reels-trends" },
+    { "title": "Metricool: canzoni di tendenza su Instagram (2 dicembre)", "url": "https://metricool.com/trending-instagram-songs/" }
+  ]
+}
