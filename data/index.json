@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-23T14:55:00+01:00",
+  "updatedAt": "2026-12-30T15:10:00+01:00",
   "reports": [
+    {
+      "id": "2026-12-30",
+      "week": "Settimana 53 · 30 dic 2026",
+      "summary": "Ultima settimana dell'anno: un addendum del 23 dicembre ritocca Orisa e indebolisce diversi eroi nel 6v6 (D.Va, Reinhardt, Wrecking Ball, Junkrat, Illari), mentre Winter Wanderland, Happy Holidays e la mini-stagione 6v6 finiscono il 4 gennaio. La Stagione 6 dovrebbe chiudersi a metà febbraio, con uno Spotlight sul 2027. Sui Reels guidano Last Christmas e Mariah Carey, ma crescono Back In Black e i recap di fine anno.",
+      "file": "reports/2026-12-30.json"
+    },
     {
       "id": "2026-12-23",
       "week": "Settimana 52 · 23 dic 2026",
